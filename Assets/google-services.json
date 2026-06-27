@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "972861141366",
+    "firebase_url": "https://cpsv20-c4744-default-rtdb.firebaseio.com",
+    "project_id": "cpsv20-c4744",
+    "storage_bucket": "cpsv20-c4744.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:972861141366:android:3cb3e8e67cf17695b6ca57",
+        "android_client_info": {
+          "package_name": "com.UnityTechnologies.com.unity.template.urpblank"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXUhUfaVHfNI2XpeuD67LtVwHqbqH8Yxc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:972861141366:android:cd3e30860182a1fbb6ca57",
+        "android_client_info": {
+          "package_name": "ute.hcmute.iot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXUhUfaVHfNI2XpeuD67LtVwHqbqH8Yxc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
